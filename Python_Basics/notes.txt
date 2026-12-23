@@ -2,6 +2,19 @@ Python
 ******
     - High Level Interpreted Programming Language
 
+To download python we need to visit - https://www.python.org/downloads/
+to check the version - use python3 --version
+
+if softwares were not ready , use the oline editor - https://www.programiz.com/python-programming/online-compiler/
+
+Use the same shortcut to comment and uncomment:
+
+Windows/Linux: Ctrl + /
+Mac: Cmd + /
+
+For one line: put the cursor anywhere on the line and press the shortcut. PyCharm adds a # at the start. Press it again to remove it.
+
+For several lines: select the lines first, then press the shortcut. Every selected line is commented, and pressing it again uncomments them.
     - Python - AI Applications
                ML
                DL
