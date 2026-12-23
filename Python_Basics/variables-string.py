@@ -185,3 +185,21 @@
 #print(3>2>1) #True
 #print(1<2<3) #True
 
+#None
+#empty / no result type
+# x = None
+# print(type(x)) #<class 'NoneType'>
+# print(x) #None
+# print(x + 10) #Err
+#We will get the below Error
+# print(x + 10)
+#           ~~^~~~
+# TypeError: unsupported operand type(s) for +: 'NoneType' and 'int'
+
+#type conversation
+x=int(10.5)
+print(x) #10
+y=float(5)
+print(y) #5.0
+z=str(100)
+print(z) #100
