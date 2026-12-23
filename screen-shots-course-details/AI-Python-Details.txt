@@ -1,0 +1,33 @@
+AI Python Details
+-----------------
+1)Variables
+2)Functions
+3) OOPs
+    Class
+	Object
+	Polymorthism
+	Inheritance
+	Encapsulation
+	Abstraction
+4)List
+   Collection of ordered elements
+   mutable(allow to modiy list data)
+   hetrogeneous
+   to represent list using square braket[]
+5)tuple
+   collection of ordered elements
+   immutable(not allow to modify tuple data)
+   hetrogeneous
+   to represent tuple using paranthesis ()
+6)set   
+   won't allow duplicates
+7)Dictionary
+   to represent key value pair {key:value}
+8)matplotlib
+   to plot graph like line,bar,pie,scatter .... etc 
+   it is close to relate to machine learning   
+9)seaborn
+  to show the graph very rich manner like    
+10)pandas
+   to interact with Excel sheets,CSV Files
+11)   
