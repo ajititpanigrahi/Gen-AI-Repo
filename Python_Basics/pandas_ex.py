@@ -25,8 +25,6 @@ import pandas as pd
 # res = pd.read_excel("top1.xlsx")
 # print(res)
 
-
-
 # data = {
 #     "ID" : [1,2,3],
 #     "Name" : ["Emp1","Emp2","Emp3"],
