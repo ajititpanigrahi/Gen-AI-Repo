@@ -6,16 +6,23 @@
 #     Working with tabular data (Ex. Excel Sheet / CSV FIle)
 #
 #     pip install pandas
+#     pip install openpyxl (for reading and writing xls file)
 
 import pandas as pd
 
-
+#read xlsx , it will return data , we need to catch data
 # df = pd.read_excel("Students.xlsx")
-# df = df[df["Marks"]>80]
-# df["Grade"] = "A++"
 # print(df)
-# df.to_excel("top.xlsx",index=False)
-# res = pd.read_excel("top.xlsx")
+#    ID  Name  Marks
+# 0   1  Std1     85
+# 1   2  Std2     90
+# 2   3  Std3     78
+
+# df = df[df["Marks"]>80] #filter the data who got more than 80 , here df is the temp variable , we are doing manupulations on temp variables i.e. df
+# df["Grade"] = "A++" #Grade is column added if marks greater than 80
+# print(df)
+# df.to_excel("top1.xlsx",index=False)
+# res = pd.read_excel("top1.xlsx")
 # print(res)
 
 
@@ -27,9 +34,12 @@ import pandas as pd
 # }
 
 # df = pd.DataFrame(data)
+# pd.read_excel("output.xlsx")
+# print(df)
 # df.to_excel("output.xlsx",index=False)
+# print(df)
 # df.to_excel("output1.xlsx",sheet_name="Employee",index=False)
-
+# print(df)
 
 # data = {
 #     "Department" : ["IT","HR","IT","HR"],
