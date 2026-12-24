@@ -1,5 +1,7 @@
 #tuple is ordered , immutable(we can't modify), allows duplicates , heterogeneous (can store multiple datatypes), it represented as ()
 #tuple is Faster compared to list
+#why tuples are preferred over list - because it uses less memory
+#tuplea are hashable
 
 # t1 = (10,20,30,40,50)
 # print(t1) #(10, 20, 30, 40, 50)
@@ -103,64 +105,65 @@
 
 
 # t = (1,2,3)
+#we can read tuple element and modify it as below
 # for i in t:
 #     i*=10
-#     print(i)
-# print(t)
+#     print(i) #10 20 30
+# print(t) #(1, 2, 3) as it is data
 
-
+#if we require both index and value than we can use enumerate() function
 # t = ("a","b","c")
 # for index,value in enumerate(t):
 #     print(index,value)
+#output
+# 0 a
+# 1 b
+# 2 c
 
-
+#iterate elements inside tuple
 # t = (10,20,30,40,50)
 # for item in t:
 #     print(item)
-
 # print(len(t))
 
-
+#when we are going to work with memory than we need to import sys(system) library
 # import sys
 # list = [1,2,3]
 # tuple = (1,2,3)
-# print(sys.getsizeof(list))
-# print(sys.getsizeof(tuple))
-
+# print(sys.getsizeof(list)) #88 list occupies high memory than tuple
+# print(sys.getsizeof(tuple)) #64 tuple occupies less memory
 
 # t = (1,2,3,4,5)
-# print(t[::-1])
+# print(t[::-1])#(5, 4, 3, 2, 1) reverse the tuple (only two methods allow in tuple count(), index())
 
-
-# a = (1,2)
-# b = (3,4)
-# print(a+b)
+# a = (1,2) #tuple 1
+# b = (3,4) #tuple 2
+# print(a+b) #(1, 2, 3, 4) merging tuple 1 and tuple 2
 
 # t = (1,2,3,2)
 # l = list(t)
 # print(l)
 
 # list = [1,2,3,4,5]
-# print(type(list))
-# t = tuple(list)
-# print(type(t))
-
+# print(type(list)) #<class 'list'>
+# t = tuple(list) #convert list to tuple
+# print(type(t)) #<class 'tuple'>
 
 # t = (1,2,3)
-# print(t * 2)
-# print(2 in t)
+# print(t * 2) # (1, 2, 3, 1, 2, 3) print tuple 2 times
+# print(2 in t) # True check 2 present is not
 
+#tuple inside tuple
 # t = (1,(2,3),(4,5))
-# print(t[1])
-# print(t[2][1])
+# print(t[1]) #(2, 3)
+# print(t[2][1]) #5
 
-
+#tuple support only two methods one is count() and other is index(), count is used to occurance
 # t = (1,2,3,2,4)
 # print(t.count(2))#2
 # print(t.index(3))#2
 
-
-
+#Here 10 is stored into e1,20 & 30 stored into e2 as it is a special , 40 is stored into e3 , 50 is stored into e4 this concept is called unpacking
 # t = (10,20,30,40,50)
 # e1,*e2,e3,e4 = t
 # print(e1)
@@ -170,21 +173,18 @@
 # print(e3)
 # print(e4)
 
+#Here 10 stored to e1, 20 stored to e2 and 30 stored to e3 - it is unpacking
 # t = (10,20,30)
 # e1,e2,e3 = t
-# print(e1,e2,e3)
+# print(e1,e2,e3) #10 20 30
 
-
+#Here we are reading only behaviour of list which is mutable hence it is allowed to modify it
 # t = (1,[2,3],4)
 # t[1][0] = 100
-# print(t)
-
-
+# print(t) #(1, [100, 3], 4)
 
 # t = (1,2,3)
 # t[0] = 100
-
-
 
 # t = (10,20,30,40,50)
 # print(t[0])

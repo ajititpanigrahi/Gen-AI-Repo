@@ -143,13 +143,15 @@ numpy
 
 Virtual Environment
 *******************
-    > python3 -m venv venv
-    
+advantages of Virtual Enviroment - This will not effect to the global setting to the laptop.
+Ex:- numpy library is limited to venv (virtual enviroment we created) this will not effect to global setting or not related to global setting
+In the company we need to create the virtual environment
+    > python3 -m venv venv (creating virtual enviroment)
+    activate the virtual enviroment once it is created in MAC , Windows(cmd,powshell) , using the below command
     > source venv/bin/activate (Mac Book)
+    >.\venv\Scripts\activate (windows)
     > venv\Scripts\activate (VSCode - cmd)
     > venv\Scripts\Activate.ps1 (VSCode - PowerShell)
-
-    
     > pip install numpy
 
 pandas

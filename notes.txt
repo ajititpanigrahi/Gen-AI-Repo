@@ -9,7 +9,7 @@ Step 2.
 Step 3.
         checkout batch-19
         open the terminal
-        powershell to command prompt
+    powershell to command prompt
         > git checkout batch-19
 
 Step 4.
