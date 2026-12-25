@@ -8,12 +8,18 @@ import seaborn as sns
 import pandas as pd
 import numpy as np
 
-# df = sns.load_dataset("tips")
+
+# Tips is a small practice dataset that Seaborn can load for you.
+# It records restaurant bills and the tips customers left, with 244 rows (one per bill) and 7 columns.
+# df = sns.load_dataset("tips") #tips is dataset available in google
 # print(df.head())
 # sns.lineplot(x="day",y="total_bill",data=df)
 # plt.show()
 
 # print(sns.get_dataset_names())
+#it will provide list of dataset available in the google
+#['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser',
+# 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
 
 
 # data = pd.DataFrame({
