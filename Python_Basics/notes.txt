@@ -154,6 +154,8 @@ In the company we need to create the virtual environment
     > venv\Scripts\Activate.ps1 (VSCode - PowerShell)
     > pip install numpy
 
+pip install -r requirements.txt
+
 pandas
 ******
     Data Analysis
