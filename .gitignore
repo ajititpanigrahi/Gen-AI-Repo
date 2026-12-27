@@ -1,4 +1,5 @@
 # Python
+#inside the .gitignore we will no need to push the __pycache__ , *.pyc, venv/ folder and those mentioned inside .gitignore file
 __pycache__/
 *.pyc
 

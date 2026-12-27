@@ -1,0 +1,56 @@
+1) GitHub
+    GitHub Hooks (Trigger)
+
+2) Jenkins
+
+3) Doker
+
+4) Ec2 (AWS)
+
+Step 1.
+    create Ec2 instance
+
+Step 2.
+    Open Below Ports
+        1) 8000 (uvicorn)
+        2) 8080 (Jenkins)
+        3) 80   (Docker)
+
+step 3.
+    Connect to Ec2 and update it
+        > sudo apt update -y
+
+step 4
+   Install Jenkin
+    https://www.jenkins.io/doc/book/installing/
+      go Linux , Installation of Java , install jdk
+      after successfully installation of jdk we need to install Jenkins
+      once jenkin installed use jenkins --version to check the version installed or not
+
+step 5
+    install docker
+    sudp apt install docker.io -y
+    check the version of docker docker --version
+
+step 6
+   enable security
+   between Jenkins and docker
+   between docker and ubuntu
+   between jenkins and ubuntu
+   sudo usermod -aG docker jenkins
+   sudo usermod -aG docker ubuntu
+   sudo usermod -aG jenkins ubuntu
+
+   restart jenkin
+    sudo systemctl restart jenkins
+    sudo systemctl status jenkins
+
+step 7
+    get jenkins pw
+       sudo cat /var/lib/jenkins/secrets/initialAdminPassword will print the password at console
+       1e9b26a744654cabb876c30b406a6daa
+step 8
+   create dockerfile
+
+step 9
+  push code to git hub
