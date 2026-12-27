@@ -54,3 +54,11 @@ step 8
 
 step 9
   push code to git hub
+
+step 10
+  create pipeline
+  Jenkinsfile
+  1) clone the code
+  2) docker image
+  3) old container running - stop / remove
+  4) run new container
