@@ -13,10 +13,10 @@ Ex.
             read pdf file
 
         sentence-transformers
-            used to create embeddings
+            used to create embeddings , used to create number vectors
 
         chromadb
-            chromadb used to connect to vectordb
+            chromadb used to connect to vectordb, used to store the number vectors
 
         openai
             used to generate AI output

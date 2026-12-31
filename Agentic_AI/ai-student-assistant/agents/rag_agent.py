@@ -9,7 +9,7 @@ WHAT DOES THE RAG AGENT DO?
 RAG = Retrieval-Augmented Generation.
 
 Problem with pure LLMs: they only know what was in their training data.
-If you upload a PDF about your company's internal policies, Claude has
+If you uploads a PDF about your company's internal policies, Claude has
 never seen it.
 
 Solution: Before asking Claude to answer, RETRIEVE the relevant passages

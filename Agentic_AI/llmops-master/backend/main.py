@@ -1,11 +1,15 @@
 # ------------------------------------------
 # IMPORT LIBRARIES
 # ------------------------------------------
+# It is used to call the API Calls
 from fastapi import FastAPI
+# CORSMiddleware is to connect to other technologies
 from fastapi.middleware.cors import CORSMiddleware
+# to uploads the pdf file
 from fastapi import UploadFile
+# to capture the file
 from fastapi import File
-# shutil is the predefined python library
+# shutil is the predefined python library , shutil is used to read pdf file from client and save to uploads folder
 # shutil, used to receive pdf files and save to local path
 import shutil
 from rag import (
@@ -21,10 +25,12 @@ from rag import (
 # CREATE FASTAPI APP
 # app - get,post,put,delete,head,trace,options,patch
 # ------------------------------------------
+# Initialize FastAPI()
 app = FastAPI()
 # ------------------------------------------
 # ADD CORS MIDDLEWARE
 # ------------------------------------------
+# connect to any other techologies
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -43,7 +49,7 @@ def home():
 # ------------------------------------------
 # PDF UPLOAD API
 # ------------------------------------------
-@app.post("/upload-pdf/")
+@app.post("/uploads-pdf/")
 async def upload_pdf(file: UploadFile = File(...)):
     # Save uploaded PDF
     pdf_path = f"../uploads/{file.filename}"

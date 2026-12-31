@@ -69,7 +69,7 @@ class Settings(BaseSettings):
 
     @property
     def pdf_dir(self) -> Path:
-        """Resolved absolute path to the PDF upload directory."""
+        """Resolved absolute path to the PDF uploads directory."""
         p = Path(self.pdf_upload_dir).resolve()
         p.mkdir(parents=True, exist_ok=True)   # auto-create if missing
         return p

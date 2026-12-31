@@ -1,15 +1,23 @@
 # CPU-only torch index — avoids pulling 4–5 GB of NVIDIA CUDA libs
 # on an EC2 instance that doesn't have a GPU.
 --extra-index-url https://download.pytorch.org/whl/cpu
-
+#
 torch
+#to devlope fastapi
 fastapi
+#to run fastapi
 uvicorn[standard]
+#it will define the llm flow
 langchain
+#to store vectors
 chromadb
+#to read pdf
 pypdf
+#to create embemdding
 sentence-transformers
+#to generate output
 openai
+#to uploads pdf files
 python-multipart
 python-dotenv
 

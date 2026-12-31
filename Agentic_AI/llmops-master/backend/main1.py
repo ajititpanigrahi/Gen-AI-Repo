@@ -43,7 +43,7 @@ def home():
 # ------------------------------------------
 # PDF UPLOAD API
 # ------------------------------------------
-@app.post("/upload-pdf/")
+@app.post("/uploads-pdf/")
 async def upload_pdf(file: UploadFile = File(...)):
     # Save uploaded PDF
     pdf_path = f"../uploads/{file.filename}"
